@@ -28,8 +28,8 @@ xgboost==2.0.2
 prophet==1.1.5
 
 # API Clients
-requests==2.31.0
-aiohttp==3.8.6
+requests==2.33.0
+aiohttp==3.14.1
 httpx==0.25.1
 
 # Utils
